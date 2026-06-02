@@ -1,0 +1,28 @@
+/* Frontend CSS */
+.post-views.entry-meta > span {
+    margin-right: 0 !important;
+    font: 16px/1;
+}
+
+.post-views.entry-meta > span.post-views-icon.dashicons {
+    display: inline-block;
+    font-size: 16px;
+    line-height: 1;
+    text-decoration: inherit;
+    vertical-align: middle;
+}
+/*
+     FILE ARCHIVED ON 11:39:56 Dec 01, 2025 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 12:34:04 Jun 02, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.294
+  load_resource: 63.709
+  PetaboxLoader3.resolve: 34.932
+  PetaboxLoader3.datanode: 14.386
+*/
